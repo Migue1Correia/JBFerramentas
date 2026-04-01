@@ -1,0 +1,6 @@
+@JBFerramentas_HostAddress = http://localhost:5145
+
+GET {{JBFerramentas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
